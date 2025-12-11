@@ -1,0 +1,17 @@
+{
+  "name": "cto-animation",
+  "version": "0.1.0",
+  "description": "An animation website",
+  "type": "module",
+  "scripts": {
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "build": "tsc",
+    "dev": "vite"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.0.0"
+  }
+}
